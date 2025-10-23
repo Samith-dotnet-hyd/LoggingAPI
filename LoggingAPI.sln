@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoggingAPI", "LoggingAPI\LoggingAPI.csproj", "{8BF2834C-29D4-45C7-AD7D-D0444925341B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BF2834C-29D4-45C7-AD7D-D0444925341B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BF2834C-29D4-45C7-AD7D-D0444925341B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BF2834C-29D4-45C7-AD7D-D0444925341B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BF2834C-29D4-45C7-AD7D-D0444925341B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E79E7B34-13BB-41BA-B8EC-17C52FE3F6D0}
+	EndGlobalSection
+EndGlobal
